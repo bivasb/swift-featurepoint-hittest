@@ -2,9 +2,21 @@
 
 **Explore feature point hit testing in a compact iOS sample.**
 
-For ios and spatial computing developers.
+For iOS and spatial computing developers.
 
 An iOS Swift sample project for exploring feature point hit testing.
+
+## How it works
+
+```mermaid
+flowchart TD
+    A[Camera and tracking] --> B[AR feature points]
+    C[Screen selection] --> D[Feature point hit test]
+    B --> D
+    D --> E{Hit found?}
+    E -->|Yes| F[Inspect result in sample]
+    E -->|No| G[Continue tracking]
+```
 
 ## 🚀 Open the sample
 
