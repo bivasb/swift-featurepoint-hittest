@@ -1,5 +1,9 @@
 # Swift Feature Point Hit Test
 
+**Explore feature point hit testing in a compact iOS sample.**
+
+For ios and spatial computing developers.
+
 An iOS Swift sample project for exploring feature point hit testing.
 
 ## 🚀 Open the sample
@@ -24,3 +28,7 @@ This is a historical sample. Current Xcode versions may require project or signi
 ## License
 
 Original code is provided under the [MIT license](LICENSE). Third-party components and media retain their own licenses and rights.
+
+---
+
+[More engineering projects](https://github.com/bivasb)
